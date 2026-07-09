@@ -1,0 +1,16 @@
+{
+    "extends": "./node_modules/pcf-scripts/tsconfig_base.json",
+    "compilerOptions": {
+        "typeRoots": ["node_modules/@types"],
+        "skipLibCheck": true
+    },
+    "include": ["src/**/*.ts", "src/**/*.tsx"],
+    "exclude": [
+        "node_modules",
+        "out",
+        "dist",
+        "src/tests/**/*",
+        "src/**/*.test.ts",
+        "src/**/*.test.tsx"
+    ]
+}

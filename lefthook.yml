@@ -1,0 +1,14 @@
+pre-push:
+  parallel: true
+  commands:
+    lint:
+      run: npm run lint
+    typecheck:
+      run: npm run typecheck
+    secrets:
+      run: gitleaks detect --no-banner --redact
+      fail_text: |
+        gitleaks failed. Either a secret was found, or the binary is not installed.
+          macOS:   brew install gitleaks
+          Windows: scoop install gitleaks   (or: winget install gitleaks)
+          Other:   https://github.com/gitleaks/gitleaks/releases

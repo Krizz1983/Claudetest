@@ -1,0 +1,13 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "vibe-template allow-list: placeholders, demo fixtures, and tests"
+paths = [
+  '''src/demo/''',
+  '''(?i)\.test\.(ts|tsx)$''',
+  '''webresources\.config\.json$''',
+]
+regexes = [
+  '''REPLACE_ME''',
+]

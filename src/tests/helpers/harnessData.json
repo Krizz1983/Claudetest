@@ -1,0 +1,17 @@
+{
+    "InitiativeList": {
+        "parameters": {
+            "initiatives": {
+                "records": {
+                    "id-1": { "pum_initiativeid": "id-1", "pum_name": "Customer 360 Platform" },
+                    "id-2": { "pum_initiativeid": "id-2", "pum_name": "Cloud Migration Phase II" },
+                    "id-3": { "pum_initiativeid": "id-3", "pum_name": "AI Forecasting Pilot" },
+                    "id-4": { "pum_initiativeid": "id-4", "pum_name": "Supply Chain Optimization" },
+                    "id-5": { "pum_initiativeid": "id-5", "pum_name": "Mobile App Redesign" }
+                },
+                "sortedRecordIds": ["id-1", "id-2", "id-3", "id-4", "id-5"]
+            },
+            "pageSize": { "raw": 25 }
+        }
+    }
+}

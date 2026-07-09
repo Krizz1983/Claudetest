@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="ContextAnd"
+           constructor="InitiativeList"
+           version="0.0.1"
+           display-name-key="InitiativeList_Display_Key"
+           description-key="InitiativeList_Desc_Key"
+           control-type="standard">
+    <external-service-usage enabled="false" />
+    <property name="pageSize"
+              display-name-key="pageSize_Display_Key"
+              description-key="pageSize_Desc_Key"
+              of-type="Whole.None"
+              usage="input"
+              required="false"
+              default-value="25" />
+    <data-set name="initiatives" display-name-key="initiatives_Display_Key" />
+    <resources>
+      <code path="index.ts" order="1" />
+    </resources>
+  </control>
+</manifest>
